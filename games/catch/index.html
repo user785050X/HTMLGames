@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Поймай квадрат</title>
+
+<style>
+
+body{
+margin:0;
+background:#111;
+color:white;
+font-family:Arial;
+text-align:center;
+overflow:hidden;
+}
+
+
+#box{
+
+width:70px;
+height:70px;
+
+background:red;
+
+position:absolute;
+
+border-radius:15px;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<h2>🎯 Поймай квадрат</h2>
+
+<p>Очки: <span id="score">0</span></p>
+
+<div id="box"></div>
+
+
+<script>
+
+
+let box=document.getElementById("box");
+let scoreText=document.getElementById("score");
+
+let score=0;
+
+
+function moveBox(){
+
+let x=Math.random()*(innerWidth-70);
+let y=Math.random()*(innerHeight-150)+100;
+
+box.style.left=x+"px";
+box.style.top=y+"px";
+
+}
+
+
+box.onclick=()=>{
+
+score++;
+
+scoreText.textContent=score;
+
+moveBox();
+
+};
+
+
+moveBox();
+
+
+</script>
+
+
+</body>
+</html>
