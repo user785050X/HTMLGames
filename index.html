@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Браузерные игры</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#181818;
+    color:white;
+}
+
+
+header{
+    background:#00b050;
+    padding:25px;
+    text-align:center;
+}
+
+
+header h1{
+    font-size:36px;
+}
+
+
+header p{
+    margin-top:10px;
+    color:#eaffea;
+}
+
+
+
+.games{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+    padding:20px;
+
+}
+
+
+
+.card{
+
+    background:#2b2b2b;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    text-align:center;
+
+    transition:0.2s;
+
+}
+
+
+.card:hover{
+
+    transform:scale(1.03);
+
+    background:#333;
+
+}
+
+
+
+.icon{
+
+    font-size:65px;
+
+}
+
+
+
+.card h2{
+
+    margin-top:10px;
+
+}
+
+
+
+.card p{
+
+    color:#bbb;
+
+    margin:10px 0 20px;
+
+}
+
+
+
+.play{
+
+    display:inline-block;
+
+    background:#00b050;
+
+    color:white;
+
+    padding:10px 25px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+.play:hover{
+
+    background:#00d060;
+
+}
+
+
+
+footer{
+
+    text-align:center;
+
+    padding:25px;
+
+    color:#888;
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>🎮 Браузерные игры</h1>
+
+<p>Играй прямо в браузере</p>
+
+</header>
+
+
+
+<div class="games">
+
+
+<div class="card">
+
+<div class="icon">🐍</div>
+
+<h2>Змейка</h2>
+
+<p>Классическая игра Snake</p>
+
+<a class="play" href="games/snake/">
+Играть
+</a>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="icon">🎯</div>
+
+<h2>Поймай квадрат</h2>
+
+<p>Проверь свою реакцию</p>
+
+<a class="play" href="games/catch/">
+Играть
+</a>
+
+</div>
+
+
+
+</div>
+
+
+
+<footer>
+
+© 2026 Браузерные игры
+
+</footer>
+
+
+</body>
+</html>
